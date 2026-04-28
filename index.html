@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofoniyas Kalkidan Kebede - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            padding: 30px 15px;
+        }
+        .cv-container {
+            max-width: 850px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .top-bar {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px 35px 20px 35px;
+        }
+        .name {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        .title {
+            font-size: 1.1rem;
+            font-weight: 300;
+            opacity: 0.95;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-size: 0.9rem;
+            opacity: 0.9;
+            align-items: center;
+        }
+        .btn-pdf {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.4);
+            padding: 8px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-left: auto;
+            transition: background 0.2s;
+        }
+        .btn-pdf:hover {
+            background: rgba(255,255,255,0.25);
+        }
+        .main-content {
+            padding: 30px 35px 35px 35px;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1e3c72;
+            border-bottom: 2px solid #e0e4e8;
+            padding-bottom: 6px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .entry {
+            margin-bottom: 15px;
+        }
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 3px;
+        }
+        .entry-header h3 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        .entry-header .location {
+            font-weight: 500;
+            color: #5a6b7a;
+            font-size: 0.9rem;
+        }
+        .entry-header .dates {
+            font-weight: 500;
+            color: #1e3c72;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+        .entry-sub {
+            font-weight: 500;
+            color: #34495e;
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+        ul {
+            padding-left: 20px;
+            color: #3b4b5c;
+            list-style-type: disc;
+        }
+        li {
+            margin-bottom: 4px;
+            line-height: 1.5;
+            font-size: 0.92rem;
+        }
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .skill-tag {
+            background: #eaf0f6;
+            color: #1e3c72;
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .edu-table {
+            width: 100%;
+            font-size: 0.9rem;
+            border-collapse: collapse;
+            margin-top: 5px;
+        }
+        .edu-table td {
+            padding: 5px 2px;
+            vertical-align: top;
+            color: #2c3e50;
+        }
+        .edu-table .degree {
+            font-weight: 600;
+        }
+        .simple-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .simple-list li {
+            margin-bottom: 5px;
+        }
+        .footer-note {
+            margin-top: 20px;
+            font-size: 0.85rem;
+            color: #5a6b7a;
+            text-align: center;
+            border-top: 1px solid #e0e4e8;
+            padding-top: 15px;
+        }
+        @media (max-width: 600px) {
+            .top-bar { padding: 20px 20px 15px 20px; }
+            .main-content { padding: 20px 20px 25px 20px; }
+            .name { font-size: 2rem; }
+            .entry-header { flex-direction: column; gap: 2px; }
+            .contact-row { gap: 10px; }
+            .btn-pdf { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="top-bar">
+            <div class="name">Sofoniyas Kalkidan Kebede</div>
+            <div class="title">Business Development | Biology Graduate</div>
+            <div class="contact-row">
+                <span>📞 +251 9XX XXX XXX</span>
+                <span>✉️ sofoniyas.k@email.com</span>
+                <span>📍 Addis Ababa, Ethiopia</span>
+                <span>🔗 linkedin.com/in/sofoniyask</span>
+                <a href="c.pdf" class="btn-pdf" download="Sofoniyas_Certificates.pdf">📄 Download Certificates</a>
+            </div>
+        </div>
+        <div class="main-content">
+            <!-- rest of the CV remains exactly as before, unchanged -->
+            <div class="section">
+                <div class="section-title">📋 Professional Summary</div>
+                <p style="color: #2c3e50; line-height: 1.6; font-size: 0.95rem;">
+                    Dedicated and adaptable professional with a Bachelor of Science in Biology and hands-on experience in business development. 
+                    Skilled in identifying growth opportunities, building client relationships, and supporting strategic initiatives. 
+                    Strong analytical mindset, excellent communication skills in Amharic and English, and a proven ability to deliver results in fast‑paced environments.
+                </p>
+            </div>
+
+            <div class="section">
+                <div class="section-title">💼 Work Experience</div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <h3>Business Development Officer</h3>
+                        <span class="dates">June 2025 – Present</span>
+                    </div>
+                    <div class="entry-sub">Libertea Manufacturing PLC | Addis Ababa, Ethiopia</div>
+                    <ul>
+                        <li>Identify and pursue new business opportunities in local and regional markets, contributing to a 15% increase in qualified leads within the first quarter.</li>
+                        <li>Develop and maintain strong relationships with corporate clients, distributors, and government stakeholders to expand the company's tea and beverage portfolio.</li>
+                        <li>Conduct market research and competitor analysis to inform product positioning and pricing strategies.</li>
+                        <li>Collaborate with sales, marketing, and production teams to align business goals and prepare compelling proposals and presentations.</li>
+                        <li>Support contract negotiations and manage after-sales follow-up to ensure client satisfaction and retention.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">🎓 Education</div>
+                <table class="edu-table">
+                    <tr>
+                        <td class="degree">Bachelor of Science in Biology</td>
+                        <td>Debre Tabor University, Debre Tabor</td>
+                        <td style="text-align:right;">2020 – 2025</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="padding-left:10px; font-size:0.85rem; color:#4a5a6a;">
+                            CGPA: 2.42 · National Exit Exam: 59% (Pass) · Regular Program
+                        </td>
+                    </tr>
+                    <tr style="height:8px;"></tr>
+                    <tr>
+                        <td class="degree">Preparatory School (Grade 11–12)</td>
+                        <td>Dejazemach Wondirad Preparatory School, Addis Ababa</td>
+                        <td style="text-align:right;">2019 – 2020</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="padding-left:10px; font-size:0.85rem; color:#4a5a6a;">
+                            Overall average 58.4 · Ranked 2/23 · Excellent conduct (A)
+                        </td>
+                    </tr>
+                    <tr style="height:8px;"></tr>
+                    <tr>
+                        <td class="degree">Secondary School (Grade 9–10)</td>
+                        <td>EB Cadamy Elbethel College Preparatory School, Addis Ababa</td>
+                        <td style="text-align:right;">2017 – 2019</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="padding-left:10px; font-size:0.85rem; color:#4a5a6a;">
+                            Grade 10 average 78.6% · Ethiopian General Secondary Education Certificate (2018) – Distinction
+                        </td>
+                    </tr>
+                    <tr style="height:8px;"></tr>
+                    <tr>
+                        <td class="degree">Primary School (Grade 8 Certificate)</td>
+                        <td>Fairway School, Yeka Sub‑City, Addis Ababa</td>
+                        <td style="text-align:right;">2016</td>
+                    </tr>
+                    <tr>
+                        <td colspan="3" style="padding-left:10px; font-size:0.85rem; color:#4a5a6a;">
+                            Average 60% · Percentile 83.5
+                        </td>
+                    </tr>
+                </table>
+                <p style="margin-top:10px; font-size:0.85rem; color:#2c3e50;">
+                    <strong>National Examinations:</strong> Secondary School Leaving Examination (SSLE) 2021 – 7 subjects, total score 403; Ethiopian General Secondary Education Certificate (Grade 10) 2018 – 9 subjects, including two A grades (Biology, Physics).
+                </p>
+            </div>
+
+            <div class="section">
+                <div class="section-title">🤝 Volunteer Experience</div>
+                <div class="entry">
+                    <div class="entry-header">
+                        <h3>Cancer Awareness Volunteer</h3>
+                        <span class="dates">June – September 2019</span>
+                    </div>
+                    <div class="entry-sub">Community Campaign, Addis Ababa</div>
+                    <ul>
+                        <li>Contributed full effort to public education initiatives on cancer prevention and early detection.</li>
+                        <li>Assisted in organizing awareness events and distributing informational materials across local communities.</li>
+                        <li>Collaborated with a team of volunteers to expand outreach and engage diverse audiences.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">📜 Certifications</div>
+                <ul class="simple-list">
+                    <li><strong>Adobe Photoshop & Video Editing</strong> – Ahadu Computer Training Center (2019) · 3‑month professional course</li>
+                    <li><strong>Certificate of Appreciation</strong> – War on Cancer Campaign (2019) · Recognized for outstanding volunteer commitment</li>
+                </ul>
+                <p style="margin-top:12px; font-size:0.9rem;">
+                    📎 <a href="c.pdf" download="Sofoniyas_Certificates.pdf" style="color:#1e3c72; text-decoration:none; font-weight:500;">View / download full certificate bundle (PDF)</a>
+                </p>
+            </div>
+
+            <div class="section">
+                <div class="section-title">⚙️ Skills</div>
+                <div class="skill-list">
+                    <span class="skill-tag">Business Development</span>
+                    <span class="skill-tag">Market Research</span>
+                    <span class="skill-tag">Client Relations</span>
+                    <span class="skill-tag">Strategic Planning</span>
+                    <span class="skill-tag">MS Office Suite</span>
+                    <span class="skill-tag">Adobe Photoshop</span>
+                    <span class="skill-tag">Video Editing</span>
+                    <span class="skill-tag">Biology Lab Techniques</span>
+                    <span class="skill-tag">Data Analysis</span>
+                    <span class="skill-tag">Amharic (Native)</span>
+                    <span class="skill-tag">English (Fluent)</span>
+                    <span class="skill-tag">Team Collaboration</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">🗣️ Languages</div>
+                <p style="color: #2c3e50;">
+                    <strong>Amharic</strong> – Native &nbsp;&nbsp;|&nbsp;&nbsp; <strong>English</strong> – Professional working proficiency (written & spoken)
+                </p>
+            </div>
+
+            <div class="footer-note">
+                References available upon request · Original diplomas and transcripts will be provided upon discharge of cost‑sharing obligations.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
